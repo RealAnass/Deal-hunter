@@ -1,0 +1,11 @@
+Make .env file and add this to it 
+
+
+# Discord Bot Token
+DISCORD_BOT_TOKEN=
+
+# Dubizzle Base URL
+DUBIZZLE_BASE_URL=https://www.dubizzle.com.eg
+
+# Scraping settings
+SCRAPING_DELAY=2  
